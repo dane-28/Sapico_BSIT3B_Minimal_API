@@ -1,5 +1,4 @@
-﻿// Controllers/CustomersController.cs
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using ProductManagementAPI.Data;
 using ProductManagementAPI.Models;

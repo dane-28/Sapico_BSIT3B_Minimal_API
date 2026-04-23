@@ -1,5 +1,4 @@
-﻿// Models/Supplier.cs
-using System.ComponentModel.DataAnnotations;
+﻿using System.ComponentModel.DataAnnotations;
 using System.Text.Json.Serialization;
 
 namespace ProductManagementAPI.Models
